@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Himanshu Joshi (Nireq) 👋
 
-<!--
-**sortscomedy216-ui/sortscomedy216-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Android, PWA & Full-Stack Web App Developer**
 
-Here are some ideas to get you started:
+I build fast, practical cross-platform applications—spanning **Android apps**, **Progressive Web Apps (PWAs)**, and **modern web experiences**—focused on clean UI, offline-ready workflows, and real-world utility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+
+- **Ganak** (`ganak-chi.vercel.app`) — Smart barcode enrichment & OCR packet-scanning application built for mobile and web.
+  - *Stack:* TypeScript, Vite, Capacitor (Android & PWA), Tesseract.js, Firebase / Supabase
+
+- **[Sumora-app](https://github.com/sortscomedy216-ui/Sumora-app)** (`sumora-app.vercel.app`) — Cross-platform photo management & gallery application with cloud sync.
+  - *Stack:* React, Vite, Tailwind CSS, Capacitor (Android & PWA), Firebase
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Frontend & Web:** React, TypeScript, JavaScript, Vite, Tailwind CSS, HTML5, CSS3, PWA
+- **Mobile / Cross-Platform:** Android, Capacitor
+- **Backend & Cloud:** Firebase, Supabase, Vercel
+
+---
+
+### 📫 Connect
+
+- **GitHub:** [@sortscomedy216-ui](https://github.com/sortscomedy216-ui)
